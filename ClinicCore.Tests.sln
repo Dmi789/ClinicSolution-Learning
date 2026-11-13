@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36616.10 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClinicCore.Tests", "ClinicCore.Tests\ClinicCore.Tests.csproj", "{52E19773-36BD-48D9-BD10-704400362E32}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClinicCore", "ClinicCore\ClinicCore.csproj", "{57028301-8B7D-464A-8934-BE0D85B438BB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{52E19773-36BD-48D9-BD10-704400362E32}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{52E19773-36BD-48D9-BD10-704400362E32}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{52E19773-36BD-48D9-BD10-704400362E32}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{52E19773-36BD-48D9-BD10-704400362E32}.Release|Any CPU.Build.0 = Release|Any CPU
+		{57028301-8B7D-464A-8934-BE0D85B438BB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{57028301-8B7D-464A-8934-BE0D85B438BB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{57028301-8B7D-464A-8934-BE0D85B438BB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{57028301-8B7D-464A-8934-BE0D85B438BB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {491FC21D-9823-481E-99AF-C22D728726C5}
+	EndGlobalSection
+EndGlobal
